@@ -3,9 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
     <title>Document</title>
 </head>
 <body>
-    <p>Photo by <a href="https://unsplash.com/@haliewestphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a></p>
+    <div id="left-side">
+        <img src="./assets/halie-west-25xggax4bSA-unsplash.jpg">
+        <div id="banner">
+            <img src="./assets/odin-lined.png">
+            <h1>ODIN</h1>
+        </div>
+        <p>Photo by <a href="https://unsplash.com/@haliewestphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a></p>
+    </div>
+
+    <div id="right-side">
+        <p class="upper-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores nam libero explicabo! Aut illum officiis numquam nam exercitationem ullam eius? Ut placeat eos sapiente illum enim, dolores animi. Corrupti, nobis.</p>
+        <p class="upper-text">You may want to know!</p>
+        <div id="form-container">
+            <form>
+                <legend>Let's do this!</legend>
+
+                <fieldset>
+                    <label for="first-name">FIRST NAME:</label>
+                    <input type="text" id="first-name" name="first-name" placeholder="John">
+
+                    <label for="last-name">LAST NAME:</label>
+                    <input type="text" id="last-name" name="last-name">
+                </fieldset>
+
+                <fieldset>
+                    <label for="passwaord">PASSWORD:</label>
+                    <input type="password" id="passwaord" name="passwaord">
+
+                    <label for="passwaord-confirm">CONFIRM PASSWORD:</label>
+                    <input type="password" id="passwaord-confirm" name="passwaord-confirm">
+                </fieldset>
+            </form>
+        </div>
+        <button>Create Account</button>
+        <p>Already have an account?<a src="">Log in</a></p>
+    </div>
 </body>
 </html>
