@@ -16,31 +16,55 @@
     </div>
 
     <div id="right-side">
-        <p class="upper-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores nam libero explicabo! Aut illum officiis numquam nam exercitationem ullam eius? Ut placeat eos sapiente illum enim, dolores animi. Corrupti, nobis.</p>
-        <p class="upper-text">You may want to know!</p>
+        <div class="upper-text">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores nam libero explicabo! Aut illum officiis numquam nam exercitationem ullam eius? Ut placeat eos sapiente illum enim, dolores animi. Corrupti, nobis.</p>
+            <p>You may want to know!</p>
+        </div>
         <div id="form-container">
-            <form>
+            <form method="POST">
                 <legend>Let's do this!</legend>
 
                 <fieldset>
-                    <label for="first-name">FIRST NAME:</label>
-                    <input type="text" id="first-name" name="first-name" placeholder="John" required>
+                    <div class="group">
+                        <label for="first-name">FIRST NAME:</label>
+                        <input type="text" id="first-name" name="first-name" placeholder="John">
+                    </div>
 
-                    <label for="last-name">LAST NAME:</label>
-                    <input type="text" id="last-name" name="last-name" required>
+                    <div class="group">
+                        <label for="last-name">LAST NAME:</label>
+                        <input type="text" id="last-name" name="last-name" placeholder="Doe">
+                    </div>
                 </fieldset>
 
                 <fieldset>
-                    <label for="passwaord">PASSWORD:</label>
-                    <input type="password" id="passwaord" name="passwaord" required>
+                    <div class="group">
+                        <label for="number">PHONE NUMBER:</label>
+                        <input type="tel" id="number" name="number" placeholder="xxx-xxx-xxxx">
+                    </div>
 
-                    <label for="passwaord-confirm">CONFIRM PASSWORD:</label>
-                    <input type="password" id="passwaord-confirm" name="passwaord-confirm" required>
+                    <div class="group">
+                        <label for="email">EMAIL:</label>
+                        <input type="email" id="email" name="email" placeholder="JohnDoe@gmail.com">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <div class="group">
+                        <label for="passwaord">PASSWORD:</label>
+                        <input type="password" id="passwaord" name="passwaord" required>
+                    </div>
+
+                    <div class="group">
+                        <label for="passwaord-confirm">CONFIRM PASSWORD:</label>
+                        <input type="password" id="passwaord-confirm" name="passwaord-confirm" required>
+                    </div>
                 </fieldset>
             </form>
         </div>
-        <button>Create Account</button>
-        <p>Already have an account?<a src="">Log in</a></p>
+        <div id="bottom-section">
+            <button type="submit">Create Account</button>
+            <p>Already have an account?<a src=""> Log in</a></p>
+        </div>
     </div>
 </body>
 </html>
